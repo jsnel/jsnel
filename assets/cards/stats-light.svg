@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Joris Snellenburg&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 109, Total Commits  : 1303, Total PRs: 318, Total PRs Reviewed: 20, Contributed to (last year): 18</desc>
+        <desc id="descId">Total Stars Earned: 110, Total Commits  : 1303, Total PRs: 318, Total PRs Reviewed: 20, Contributed to (last year): 18</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 47.14974814750106;
+        stroke-dashoffset: 46.94173222704184;
       }
     }
   
@@ -158,7 +158,7 @@
         x="224.01"
         y="12.5"
         data-testid="stars"
-      >109</text>
+      >110</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
