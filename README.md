@@ -2,7 +2,7 @@
   <img src="./assets/loss-landscape-banner.webp" width="900" alt="Wireframe loss landscape with an optimization path descending into a minimum." />
 </p>
 
-Computational physicist at [Cassini Technologies](https://cassini-technologies.com/), with a background in photosynthesis research. My open-source work primarily focuses on global and target analysis of time-resolved spectroscopy.
+Computational physicist with a background in photosynthesis research. Currently working in MedTech at [Cassini Technologies](https://cassini-technologies.com/) as Research Engineer. Open-source work primarily focuses on development of software and educational material for global and target analysis of time-resolved spectroscopy.
 
 ## Selected work
 
